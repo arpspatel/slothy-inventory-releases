@@ -214,7 +214,8 @@ click **$ Payment Completed** on Pending Trades or *Mark paid* in Trade History'
 unpaid trade asks whether to mark it paid or keep showing the payment as owed.
 
 **Packing slips.** **🖨 Packing slips** lists the open sells not yet delivered. **Print selected** opens a 4x6 page:
-each sell is a slip with **username · name · tracking**, then one line per item. As many slips as fit go on each
+each sell is a slip with **username · name · tracking**, the **Box** its label was bought for (labels bought in the
+app), then one line per item. As many slips as fit go on each
 label, with a dashed ✂ cut line between them. Print at 4x6, scale 100%.
 
 

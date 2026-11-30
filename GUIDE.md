@@ -178,6 +178,10 @@ Your open trades. Right-click a trade (or use **More ▾**) for the less common 
 ticked. **Print selected** opens a 4x6 page in your browser with its print dialog:
 
 - Each sell is a slip: **username · name · tracking**, then one line per item (qty, weight and name, grade, serial).
+- If you bought the label in the app, the slip also shows **Box:** the box and weight you bought it for
+  (e.g. *10x8x4 in · 1 lb 4 oz* or *Small Flat Rate Box · 6 oz*), so you know what to pack it in; labels bought
+  before this version get theirs filled in at the next tracking sync. The list has a
+  *Box* column too.
 - As many slips as fit go on each label, with a dashed ✂ cut line and a little space between them. A slip is never
   split across two labels.
 - Print to your label printer at **4x6, scale 100%**.

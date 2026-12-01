@@ -12,7 +12,7 @@ How to use the app, page by page. For a start-to-finish walkthrough of recording
 - [Pending Trades](#pending-trades)
 - [Trade History](#trade-history)
 - [Package tracking](#package-tracking)
-- [For Sale](#for-sale)
+- [Selling: what's available](#selling-whats-available)
 - [Consignments](#consignments)
 - [Counterparties](#counterparties)
 - [Expenses and shipping labels](#expenses-and-shipping-labels)
@@ -441,28 +441,20 @@ state they're in now and which state they're going to.
 *Packages counted by the state they're in now, a line per pair of states: pale for travelled, an arrow for still to go
 (practice data, made-up addresses).*
 
-## For Sale
+## Selling: what's available
 
-**Available for Sale** shows what you can still sell: everything on hand, less units already on an open sell and units
-you're keeping. Each row has its available quantity, sell pending, asking price, ask total, average cost per ounce, cost,
-profit at ask, margin, melt and premium over melt.
+Everything on hand that you aren't keeping is for sale; there's no separate listing step. On **Inventory**, set **Show**
+to **Available for sale** to list only items with something left to sell. The **Available** column is on hand − sell
+pending − keeping. Example: 2 bars on hand, 1 kept and 1 on an open sell leaves 0, so the item isn't listed.
 
-
-![The For Sale page](images/for-sale.png)
-
-*Available for Sale: what can still be sold.*
-
-- **Available** = on hand − sell pending − keeping. Example: 2 bars on hand, 1 kept and 1 on an open sell leaves 0, so
-  the item drops off this page. On hand and Keeping are on the Inventory page.
 - **Avg cost/oz** is the average cost divided by the item's weight, in the same ounce as spot, so you can price
   against spot. A product row divides its total cost by its total ounces.
 - **Ask price…** sets the asking price per unit. Select several to give them all one price.
-- **Keep…** marks items or units as not for sale; they come off this page but stay in your inventory.
-- **Colors:** yellow rows have no asking price yet; red rows are asking less than they cost.
-- **Sell selected…** starts one sell for the selected items, with their available quantities and prices filled in.
-  Double-click a Qty or Unit $ cell to change it. **Lot price…** splits one agreed total across the lines in
+- **Keep…** marks items or units as not for sale; they stay in your inventory but aren't available.
+- **Sell selected…** with several items selected starts one sell, with their available quantities and asking prices
+  filled in. Double-click a Qty or Unit $ cell to change it. **Lot price…** splits one agreed total across the lines in
   proportion to their value. Anything you don't sell stays available.
-- **✨ AI price check** looks up current prices; see [AI features](#ai-features).
+- **✨ AI price check** and **Price details** look up current prices; see [AI features](#ai-features).
 
 ## Consignments
 
@@ -555,8 +547,8 @@ Google AI Pro subscription doesn't include an API key.) Settings shows this mont
   and works out which column is which. You review and adjust the result, try it with **Preview**, then **Import**. The
   rest of your data is never sent to Google. On the free tier, Google may use what it's sent to improve its products,
   including any names or addresses in those 25 rows.
-- **✨ AI price check** (For Sale): select up to 10 listings, and Gemini searches the web for dealer prices and recent
-  sales, with links. Its suggested price shows in the **AI est./u** column, and **Price details** shows the sources with
+- **✨ AI price check** (Inventory): select up to 10 items, and Gemini searches the web for dealer prices and recent
+  sales, with links. **Price details** (one item) shows the suggested price and the sources, with
   a *Use as ask* button. These are estimates, so check the links. Web search needs a paid-tier key (turn on billing in
   AI Studio); the first 5,000 searches a month are free.
 
@@ -653,7 +645,7 @@ For any other layout, use **Import any spreadsheet with AI…** (see [AI feature
 
 | Keys | Does |
 |---|---|
-| Ctrl+1 … Ctrl+0 | Dashboard, Inventory, Available for Sale, Pending Trades, Trade History, Reports, Consignments, (a shared book's page), Counterparties, Expenses |
+| Ctrl+1 … Ctrl+9 | Dashboard, Inventory, Pending Trades, Trade History, Reports, Consignments, (a shared book's page), Counterparties, Expenses |
 | Ctrl+M | Shipments Map |
 | Ctrl+, | Settings |
 | Ctrl+B | New buy |

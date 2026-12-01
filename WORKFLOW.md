@@ -96,8 +96,7 @@ day; the rest are for looking things up and reporting.
 | Page | Use it for | Key actions |
 |---|---|---|
 | **Dashboard** | Holdings at a glance: units, cost basis, melt, melt − cost, total sold, realized P/L, expenses, net P/L this year and this month, buys pending, sells pending (with estimated profit), available for sale (value and profit at ask). Holdings by metal (items, weight, cost, average cost per ounce, melt), with ▸ to open each metal's types; metals aren't added together. *Needs attention* list. Tracking and spot status. | ⟳ Live prices, ⟳ Sync tracking, ➕ Add to TrackingApp, Reports |
-| **Inventory** | Every item with on hand, incoming, sell pending, bought, sold, avg cost, on-hand cost, sold $, realized P/L, ounces, melt and available. Products with several serials fold under a bold row (▸). Yellow = has open trades; red = oversold. Type (Vintage, Modern, Art, Generic, Sovereign, Pour or your own) has its own column and filter. | ＋ New item, Buy more…, Sell selected…, Ask price…, Move to book…, Keep…, Edit, Combine…, History, Picture, Delete |
-| **Available for Sale** | What you can still sell: available (on hand − sell pending − kept), sell pending, ask, ask total, avg cost per ounce, cost, profit at ask, margin, melt, over melt. Products fold under a bold row; select it to act on all its serials. Yellow = no ask price; red = ask below cost. | Sell selected…, Ask price…, Item details, ✨ AI price check, Price details, Keep… |
+| **Inventory** | Every item with on hand, incoming, sell pending, bought, sold, avg cost, avg cost per ounce, on-hand cost, sold $, realized P/L, ounces, melt and available. Show → Available for sale lists only what you can still sell. Products with several serials fold under a bold row (▸). Yellow = has open trades; red = oversold. Type (Vintage, Modern, Art, Generic, Sovereign, Pour or your own) has its own column and filter. | ＋ New item, Buy more…, Sell selected…, Ask price…, Move to book…, ✨ AI price check, Price details, Keep…, Edit, Combine…, History, Picture, Delete |
 | **Pending Trades** | Open buys and sells, from payment to delivery. Pink = no items linked; green = delivered. | ＋ New buy / sell, Edit, $ Payment Completed, ✔ Trade Completed, 🏷 Create label…, 🖨 Print labels, 🖨 Packing slips, More (Track, Copy tracking link, Copy label as a picture, Refund label, Sync tracking now, Add to TrackingApp now, Open post / order link, Set post / order link… for the selected trades, Partly delivered, Lost, Cancel, Delete) |
 | **Shipments Map** | Open packages by state: a bubble in each state with how many are there now (last scan, kept through scans with no place), green for delivered; one line per pair of states, pale for travelled and a bold arrow for still to go. States shaded by how many packages are headed there. | Sells / Buys and status filters, hover a dot, double-click to open the trade, ⟳ Sync tracking now (Ctrl+M) |
 | **Trade History** | Finished trades (completed, lost, cancelled) and the profit on every sale. *By trade*: one row per trade with total, cost, P/L, shipping gain or cost, payment and tracking. *By item sold*: one row per item with qty, sale price, cost basis, P/L, margin, buyer, payment. Footer: P/L − expenses = net. | By trade / By item sold, View / edit, Reopen, Return / refund…, Open link, Delete, From / To, This year |
@@ -159,7 +158,7 @@ its effect.
 | **Sell pending** | Units on open sells (still on hand until the sell is completed) |
 | **Available** | On hand − sell pending − units you keep: what you can still offer someone else |
 
-Mark pieces you aren't selling with **Keep…** (Inventory, Available for Sale or the item window); everything else on
+Mark pieces you aren't selling with **Keep…** (Inventory or the item window); everything else on
 hand is for sale, with no separate listing step.
 
 ### Buying
@@ -192,7 +191,7 @@ one.
 
 *A sell waiting for payment: Paid? says *Not paid yet* until you click $ Payment Completed.*
 
-1. Pending Trades → **＋ New sell** (Ctrl+S), or Inventory / For Sale → select items → **Sell selected…**. For a
+1. Pending Trades → **＋ New sell** (Ctrl+S), or Inventory → select items → **Sell selected…**. For a
    product, you pick which serials go.
 2. Set qty and sale price per unit, the counterparty, and the shipping you collected from the buyer (0 for free
    shipping or an offer that includes it). Save. The items now show as **Sell pending**.
@@ -291,8 +290,8 @@ serial with its own photo can also have *This serial's picture*, shown instead o
 Everything on hand that you aren't keeping is for sale; there's nothing to list.
 
 1. **Keep what isn't for sale:** select it → **Keep…** (for one item with several units, choose how many). Kept units
-   stay in your inventory but leave Available for Sale.
-2. **Set asking prices:** Available for Sale (or Inventory) → select items → **Ask price…** → the price per unit. With
+   stay in your inventory but aren't available for sale.
+2. **Set asking prices:** Inventory (Show → Available for sale) → select items → **Ask price…** → the price per unit. With
    several selected (Ctrl/Shift-click, or a product's bold row for all its serials), they all get that price; a blank
    clears it.
 3. **Price against spot:** *Avg cost/oz* shows what each ounce cost you, in the same ounce as spot, next to profit at
@@ -423,7 +422,7 @@ deals the moment they're agreed.
 ### Every week
 
 - [ ] Pending Trades: anything stuck for more than a week? Chase it, or mark Lost/No Refund or Cancel.
-- [ ] Available for Sale: update ask prices against spot; **Keep…** anything you've decided not to sell.
+- [ ] Inventory, Show → Available for sale: update ask prices against spot; **Keep…** anything you've decided not to sell.
 - [ ] Inventory: scan for red (oversold) or yellow rows that shouldn't still be open.
 - [ ] Settings → *Data & backups* → **Back up now…** (unless the database lives in OneDrive or Dropbox, or an extra backup folder is
   set).

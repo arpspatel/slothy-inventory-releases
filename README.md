@@ -11,6 +11,9 @@ Windows desktop app for tracking a precious-metals inventory: buys and sells, tr
 **New here?** Read [how the workflow works](WORKFLOW.md): recording buys and sells from start to finish, and how
 they change your inventory, cost and profit. The [user guide](GUIDE.md) covers each page of the app.
 
+**Optional accounts:** the [quick start](GUIDE.md#quick-start) shows how to get a free Gemini AI key (imports any
+spreadsheet layout), a free Shippo account (shipping labels) and a Parcel subscription (package tracking).
+
 
 ![The Dashboard](images/dashboard.png)
 

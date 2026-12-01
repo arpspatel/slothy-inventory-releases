@@ -74,7 +74,7 @@ labels, Gemini), *Spot prices* and *Data & backups*. Each opens the settings win
    **Move database…** for an automatic off-PC copy. The app also saves its own copies in a `backups` folder next to
    the database (each day you open it, before any delete and before each update). To keep a second copy off this
    PC too, set Settings → *Data & backups* → *Extra backup folder* → **Choose folder…** (a NAS share or a USB drive): every automatic
-   backup is also copied there, and *Keep the last … days there* (7 by default) stops it filling up.
+   backup is also copied there, as the database and as an Excel workbook, and *Keep the last … days there* (7 by default) stops it filling up.
 
 Keys are encrypted for your Windows account. A copy of the database on another PC or account won't carry working keys;
 enter them again there.

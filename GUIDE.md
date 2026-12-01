@@ -3,6 +3,7 @@
 How to use the app, page by page. For a start-to-finish walkthrough of recording buys and sells, see
 [how the workflow works](WORKFLOW.md). To install the app, see the [README](README.md).
 
+- [Quick start: optional accounts](#quick-start)
 - [Getting started](#getting-started)
 - [The basics: quantities come from trades](#the-basics-quantities-come-from-trades)
 - [Dashboard](#dashboard)
@@ -20,6 +21,67 @@ How to use the app, page by page. For a start-to-finish walkthrough of recording
 - [Settings, backups and your data](#settings-backups-and-your-data)
 - [Importing your spreadsheet](#importing-your-spreadsheet)
 - [Shortcuts](#shortcuts)
+
+## Quick start
+
+The app works on its own: you can import or type in your inventory and record buys and sells without signing up for
+anything. These three free or low-cost accounts are **optional**. Each one adds a feature, and together they bring out
+the app's full potential. Set up the ones you want, in any order. Each key or token goes into **Settings →
+Integrations**, where it's stored encrypted on your PC.
+
+| Step | Service | What it adds | Cost |
+|---|---|---|---|
+| 1 | Google Gemini (AI) | Import a spreadsheet in any layout; AI price checks | Free |
+| 2 | Shippo | Buy shipping labels inside the app | Free account; you pay the postage |
+| 3 | Parcel (ParcelApp) | Track packages coming to you, and labels bought elsewhere | Premium, $4.99 a year |
+
+### Step 1: a free Gemini AI key (recommended)
+
+**Recommended before your first import.** With a Gemini key, **File → Import any spreadsheet with AI…** reads your
+spreadsheet as it is and works out which column is which. You don't have to convert it to a set format first.
+
+1. Go to [aistudio.google.com/apikey](https://aistudio.google.com/apikey) and sign in with your Gmail (any Google
+   account).
+2. Accept the terms if asked, then click **Create API key**. Copy the key.
+3. In the app, open **Settings → Integrations → Gemini (AI)…**, paste the key and click **Save key**.
+
+**Cost:** free. The free tier has daily limits that are far more than an import or a few price checks need. Settings
+shows this month's usage. A Gemini app or Google AI Pro subscription doesn't include an API key; you need this one.
+On the free tier, Google may use what it's sent to improve its products. For an import that's only the first 25 rows
+of each sheet. The AI price check's web search needs billing turned on in AI Studio; see [AI features](#ai-features).
+
+### Step 2: a free Shippo account for shipping labels
+
+With a Shippo API token, **🏷 Create label…** on Pending Trades compares carrier rates, buys the label, saves it and
+puts the tracking number on the trade. Labels bought this way are tracked automatically.
+
+1. Sign up at [goshippo.com](https://goshippo.com) on the free **Starter** plan.
+2. In your Shippo account settings, add a payment method for postage.
+3. Open [apps.goshippo.com/settings/api](https://apps.goshippo.com/settings/api) and generate an API token. A
+   **live** token (`shippo_live_…`) buys real labels. A **test** token (`shippo_test_…`) makes free sample labels,
+   which is handy for trying the app out.
+4. In the app, open **Settings → Integrations → Shipping labels…**, paste the token, click **Save key**, then fill in
+   **Ship-from address…** (it needs a phone number and an email).
+
+**Cost:** the account is free. You pay the postage for each label you buy, usually at discounted rates. Shippo may
+also charge a small fee per label above a monthly number; see [goshippo.com/pricing](https://goshippo.com/pricing) for
+current fees. More in [Buying shipping labels](#buying-shipping-labels).
+
+### Step 3: a Parcel subscription for tracking
+
+**Parcel** tracks the packages coming to you (your buys) and any labels you didn't buy in the app. The app adds your
+tracking numbers to Parcel and reads back their status, so you can follow them in Parcel on your iPhone, iPad or Mac
+too.
+
+1. Install Parcel from [parcelapp.net](https://parcelapp.net) (App Store) and subscribe to **Premium** in the app.
+   The API needs Premium.
+2. Sign in at [web.parcelapp.net](https://web.parcelapp.net) and generate an **API key**.
+3. In the app, open **Settings → Integrations → Tracking…**, choose **ParcelApp** as the service, paste the key and
+   click **Save key**.
+
+**Cost:** Parcel Premium is **$4.99 a year** (the price can vary by country). Parcel allows 20 new tracking numbers a
+day and 20 status checks an hour. The app counts its calls and stays under these limits. See
+[Package tracking](#package-tracking).
 
 ## Getting started
 
@@ -558,7 +620,9 @@ Closing the window keeps everything as saved; each part has its own **Save** but
   (last 30 kept), before anything is deleted (last 20) and before each update (last 10). *Open backups* shows them. To
   restore one, close the app and copy it over `inventory.db`, or use **File → Open / new database…**.
 - **Extra backup folder:** Settings → *Data & backups* → *Extra backup folder* → **Choose folder…** (for example a
-  NAS share or a USB drive). Every automatic backup is then also copied there. *Keep the last … days there*
+  NAS share or a USB drive). Every automatic backup is then also copied there in two formats: the database
+  (`.db`, to restore from) and an Excel workbook with the same name (`.xlsx`, the same sheets as **File → Export to
+  Excel…**, to open anywhere). *Keep the last … days there*
   (7 by default) removes older ones from that folder so it doesn't fill up. Leave the folder blank to keep backups
   only next to the database. If the folder can't be reached, your normal backup is still
   made, the app tells you, and today's copy goes there the next time the app opens. **Clear** turns it off.

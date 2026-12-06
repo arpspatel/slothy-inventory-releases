@@ -237,16 +237,17 @@ Your open trades. Right-click a trade (or use **More ▾**) for the less common 
 ### Packing slips (4x6 labels)
 
 **🖨 Packing slips** lists the open sells that haven't been delivered yet, with the ones you had selected already
-ticked. **Print selected** opens a 4x6 page in your browser with its print dialog:
+ticked. **Print selected** opens the same print window as labels, with a preview of each 4x6 page:
 
 - Each sell is a slip: **username · name · tracking**, then one line per item (qty, weight and name, grade, serial).
 - If you bought the label in the app, the slip also shows **Box:** the box and weight you bought it for
   (e.g. *10x8x4 in · 1 lb 4 oz* or *Small Flat Rate Box · 6 oz*), so you know what to pack it in; labels bought
   before this version get theirs filled in at the next tracking sync. The list has a
   *Box* column too.
-- As many slips as fit go on each label, with a dashed ✂ cut line and a little space between them. A slip is never
-  split across two labels.
-- Print to your label printer at **4x6, scale 100%**.
+- As many slips as fit go on each label, with a dashed ✂ cut line and a little space between them. A slip that
+  doesn't fit what's left of a label starts a new one; only a slip too long for a whole label carries on onto the next.
+- Pick your label printer and click **Print**. The printer and its settings (paper 4x6) are the same ones remembered
+  for labels; **Open PDF** prints from your PDF viewer instead.
 
 
 ![Choosing sells to print](images/packing-slips-dialog.png)
@@ -458,6 +459,12 @@ pending − keeping. Example: 2 bars on hand, 1 kept and 1 on an open sell leave
 
 ## Consignments
 
+Consignments are **off** unless you turn them on: **Settings → Consignments… → Use consignments in this book**. While
+they're off, the Consignments page, the *Consigned* view on Inventory and the *Owed to consignors* card are hidden.
+Turning them on asks first, because once they're on you can turn them off only when no consigned items are here or
+on an open sell and nothing is owed to a consignor; if something is still open, the app lists it. Shared books don't
+use consignments.
+
 Items someone gives you to sell for a fee. They're sold with ordinary sells, but they're never part of your own units,
 cost, melt or holdings, and the profit on each sale is only your fee.
 
@@ -595,6 +602,7 @@ its own tab, so you only see one area at a time:
 | Integrations → Shipping labels… | Shipping labels | Label service token, *Ship-from address…* |
 | Integrations → Gemini (AI)… | Gemini (AI) | Gemini key, price-check sites, model, this month's usage |
 | Spot prices… | Spot prices | Manual prices, ⟳ Live prices, *Refresh live prices every … minutes* |
+| Consignments… | Consignments | *Use consignments in this book* (off unless you turn it on) |
 | Data & backups… | Data & backups | Database file, folders, *Move database…*, *Back up now…*, extra backup folder |
 
 Closing the window keeps everything as saved; each part has its own **Save** button.

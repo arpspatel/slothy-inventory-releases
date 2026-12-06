@@ -101,7 +101,7 @@ day; the rest are for looking things up and reporting.
 | **Shipments Map** | Open packages by state: a bubble in each state with how many are there now (last scan, kept through scans with no place), green for delivered; one line per pair of states, pale for travelled and a bold arrow for still to go. States shaded by how many packages are headed there. | Sells / Buys and status filters, hover a dot, double-click to open the trade, ⟳ Sync tracking now (Ctrl+M) |
 | **Trade History** | Finished trades (completed, lost, cancelled) and the profit on every sale. *By trade*: one row per trade with total, cost, P/L, shipping gain or cost, payment and tracking. *By item sold*: one row per item with qty, sale price, cost basis, P/L, margin, buyer, payment. Footer: P/L − expenses = net. | By trade / By item sold, View / edit, Reopen, Return / refund…, Open link, Delete, From / To, This year |
 | **Reports** | Month-by-month P&L for a year or all years: sales, cost of sales, lost buys, gross P/L, each expense category, net P/L, buys. Chart of net P/L per month. Sales broken down by metal, channel, counterparty or item. | Year, click a month or bar, Sales by, Export CSV… |
-| **Consignments** | Items people gave you to sell for a fee: per person, items here and sold, your fees, paid out and still owed. Never part of your own stock or cost. | ＋ Take in items…, Pay out…, Give back unsold…, Statement…, Their fee %… |
+| **Consignments** (turn on in Settings → Consignments…) | Items people gave you to sell for a fee: per person, items here and sold, your fees, paid out and still owed. Never part of your own stock or cost. | ＋ Take in items…, Pay out…, Give back unsold…, Statement…, Their fee %… |
 | **Counterparties** | Everyone you trade with, grouped by type with totals (counterparties, trades, open, bought from, sold to, last trade). ▸ opens a type. | ＋ New counterparty, Edit, Show trades, ＋ Buy from, ＋ Sell to, Delete |
 | **Expenses** | Shipping, materials, fees, other. Shipping and fees from trades, and label costs (uploaded files and labels bought in the app), show here automatically. Totals by category. | Add, edit, delete; date filter; Shipping labels… (upload, print, open, void) |
 | **Settings** (menu at the top, Ctrl+,) | Integrations (tracking service and sync timer; shipping labels: token, ship-from address; Gemini key, price-check sites), spot prices, data location and backups (with an optional extra backup folder), API usage. | Save key, Save prices, Move database…, Back up now…, Open backups, Choose folder… |
@@ -212,10 +212,10 @@ unpaid trade doesn't make it look paid. It shows **· unpaid** in the status and
 click **$ Payment Completed** on Pending Trades or *Mark paid* in Trade History's right-click menu. Completing an
 unpaid trade asks whether to mark it paid or keep showing the payment as owed.
 
-**Packing slips.** **🖨 Packing slips** lists the open sells not yet delivered. **Print selected** opens a 4x6 page:
+**Packing slips.** **🖨 Packing slips** lists the open sells not yet delivered. **Print selected** opens the app's print window (like labels):
 each sell is a slip with **username · name · tracking**, the **Box** its label was bought for (labels bought in the
 app), then one line per item. As many slips as fit go on each
-label, with a dashed ✂ cut line between them. Print at 4x6, scale 100%.
+label, with a dashed ✂ cut line between them. Pick the label printer and **Print**.
 
 
 ![A 4x6 packing slip label](images/packing-slip-label.png)

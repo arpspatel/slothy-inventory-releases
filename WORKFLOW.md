@@ -20,7 +20,7 @@ For a page-by-page reference, see the [user guide](GUIDE.md).
 
 Everything runs on your PC. Your data lives in one file (`inventory.db`), and API keys are stored encrypted for your
 Windows account. The app goes online only when it opens, when you click a button, and on the timers you turn on in
-Settings: your tracking service, gold-api.com for spot prices, your label service when you buy a label, Gemini for
+Settings: your tracking service, gold-api.com for spot prices, goldback.com for the Goldback rate, your label service when you buy a label, Gemini for
 the optional AI features, and GitHub to check for app updates.
 
 | Concept | What it means |
@@ -42,7 +42,7 @@ collected from the buyer on a sell. Both flow to Expenses, with money collected 
 Neither changes unit cost or sale price.
 
 **Melt** = ounces on hand × today's spot. Gold, silver, platinum and palladium use troy ounces. Copper uses avoirdupois
-ounces and spot $/lb ÷ 16.
+ounces and spot $/lb ÷ 16. Goldbacks are counted in Goldbacks (GB) at goldback.com's daily rate.
 
 ## Getting up and running
 
@@ -66,7 +66,7 @@ labels, Gemini), *Spot prices* and *Data & backups*. Each opens the settings win
    [aistudio.google.com/apikey](https://aistudio.google.com/apikey). Web-search price checks need a paid-tier key. Set
    your preferred price-check sites underneath.
 5. **Check spot prices.** Live prices load when the app opens. If they can't be fetched, type them in Settings →
-   *Spot prices…* → **Save prices**. Copper is $/lb; the others are $/troy oz. Optional: *Refresh live prices
+   *Spot prices…* → **Save prices**. Copper is $/lb, Goldback is $ per Goldback; the others are $/troy oz. Optional: *Refresh live prices
    every … minutes* (5 or more) keeps them current while the app is open.
 6. **Shipping labels (optional).** To buy labels in the app, paste your label service's API token in Settings →
    Integrations → *Shipping labels* and fill in *Ship-from address…* (with a phone number and an email).

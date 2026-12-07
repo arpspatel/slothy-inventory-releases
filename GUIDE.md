@@ -137,8 +137,14 @@ app converts everything to ounces as you type:
 |---|---|---|
 | Gold, silver, platinum, palladium | troy ounce (31.1035 g) | `ozt` |
 | Copper | regular (avoirdupois) ounce (28.3495 g) | `oz avdp` |
+| Goldback | counted in Goldbacks: unit `GB`, the note's denomination | `GB` |
 
 So a 1 kg silver bar is 32.15 ozt, and a 1 kg copper bar is 35.27 oz avdp. Melt value uses the matching spot price.
+
+**Goldbacks** are a metal of their own, not gold, so their price above the gold in them doesn't raise your gold
+average. Pick metal **Goldback** and the unit switches to **GB**; enter the note's denomination as the weight (a 5
+Goldback is 5 GB). Their value is goldback.com's daily exchange rate (US$ per Goldback, set at 10 AM MST), fetched
+with the spot prices at most once an hour; you can also type it in Settings → *Spot prices…*.
 
 ### Products and serials
 

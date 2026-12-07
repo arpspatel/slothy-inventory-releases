@@ -115,7 +115,8 @@ You never type how many of something you have. The app works it out from your tr
   month, buys pending (value on the way), sells pending (value and estimated profit) and listed for sale (value and
   profit at your asking price). **Cash** appears once the book has money in / out entries (see
   [Separate books](#separate-books-a-partners-money-a-personal-collection)); click it to open them.
-- **Holdings by metal and type:** one row per metal with items on hand, weight, cost, average cost per ounce and melt.
+- **Holdings by metal and type:** one row per metal with items on hand, items incoming (on open buys), weight, cost,
+  average cost per ounce and melt (Goldbacks: value at the Goldback rate).
   ▸ opens its types.
 - **Needs attention:** open trades that are waiting on a step from you.
 
@@ -167,7 +168,7 @@ metal, name, mint, weight and grade count as one **product**.
 
 ### Item types, pictures and cost
 
-- **Type:** Vintage, Modern, Art, Generic, Sovereign or Pour, or type your own. Set it in **Edit**. Inventory can filter
+- **Type:** Vintage, Modern, Art, Generic or Sovereign, or type your own. Set it in **Edit**. Inventory can filter
   by type (*Not set* finds items without one). It doesn't affect prices or P/L.
 - **Picture:** paste a web link to the item's photo into *Picture URL* in **Edit**. **Picture** on Inventory opens it.
   Serials of a product share one picture, and a serial can have its own instead.

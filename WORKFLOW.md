@@ -95,9 +95,9 @@ day; the rest are for looking things up and reporting.
 
 | Page | Use it for | Key actions |
 |---|---|---|
-| **Dashboard** | Holdings at a glance: units, cost basis, melt, melt − cost, total sold, realized P/L, expenses, net P/L this year and this month, buys pending, sells pending (with estimated profit), available for sale (value and profit at ask). Holdings by metal (items, incoming, weight, cost, average cost per ounce, melt; Goldbacks at the Goldback rate), with ▸ to open each metal's types; metals aren't added together. *Needs attention* list. Tracking and spot status. The sidebar shows spot and the Goldback rate. | ⟳ Live prices, ⟳ Sync tracking, ➕ Add to TrackingApp, Reports |
+| **Dashboard** | Holdings at a glance: units, cost basis, melt, melt − cost, total sold, realized P/L, expenses, net P/L this year and this month, buys pending, sells pending (with estimated profit), available for sale (value and profit at ask). Holdings by metal (items, incoming, weight, cost, average cost per ounce, melt; Goldbacks at the Goldback rate), with ▸ to open each metal's types; metals aren't added together. *Needs attention* list. Tracking and spot status. The sidebar shows spot and the Goldback rate. | ⟳ Live prices, ⟳ Sync tracking, Reports |
 | **Inventory** | Every item with on hand, incoming, sell pending, bought, sold, avg cost, avg cost per ounce, on-hand cost, sold $, realized P/L, ounces, melt and available. Show → Available for sale lists only what you can still sell. Products with several serials fold under a bold row (▸). Yellow = has open trades; red = oversold. Type (Vintage, Modern, Art, Generic, Sovereign or your own) has its own column and filter. | ＋ New item, Buy more…, Sell selected…, Ask price…, Move to book…, ✨ AI price check, Price details, Keep…, Edit, Combine…, History, Picture, Delete |
-| **Pending Trades** | Open buys and sells, from payment to delivery. Pink = no items linked; green = delivered. | ＋ New buy / sell, Edit, $ Payment Completed, ✔ Trade Completed, 🏷 Create label…, 🖨 Print labels, 🖨 Packing slips, More (Track, Copy tracking link, Copy label as a picture, Refund label, Sync tracking now, Add to TrackingApp now, Open post / order link, Set post / order link… for the selected trades, Partly delivered, Lost, Cancel, Delete) |
+| **Pending Trades** | Open buys and sells, from payment to delivery. Pink = no items linked; green = delivered. | ＋ New buy / sell, Edit, $ Payment Completed, ✔ Trade Completed, 🏷 Create label…, 🖨 Print labels, 🖨 Packing slips, More (Track, Copy tracking link, Copy label as a picture, Refund label, Sync tracking now, Open post / order link, Set post / order link… for the selected trades, Partly delivered, Lost, Cancel, Delete) |
 | **Shipments Map** | Open packages by state: a bubble in each state with how many are there now (last scan, kept through scans with no place), green for delivered; one line per pair of states, pale for travelled and a bold arrow for still to go. States shaded by how many packages are headed there. | Sells / Buys and status filters, hover a dot, double-click to open the trade, ⟳ Sync tracking now (Ctrl+M) |
 | **Trade History** | Finished trades (completed, lost, cancelled) and the profit on every sale. *By trade*: one row per trade with total, cost, P/L, shipping gain or cost, payment and tracking. *By item sold*: one row per item with qty, sale price, cost basis, P/L, margin, buyer, payment. Footer: P/L − expenses = net. | By trade / By item sold, View / edit, Reopen, Return / refund…, Open link, Delete, From / To, This year |
 | **Reports** | Month-by-month P&L for a year or all years: sales, cost of sales, lost buys, gross P/L, each expense category, net P/L, buys. Chart of net P/L per month. Sales broken down by metal, channel, counterparty or item. | Year, click a month or bar, Sales by, Export CSV… |
@@ -312,11 +312,11 @@ can follow packages in that service's own app on your phone too. Pick the servic
 - Each service limits how many numbers you can add a day and how often you can sync. The app counts its own calls
   and won't make one that would go over, so an add is never wasted. Settings shows how many you've used.
 - Saving a tracking number sets the trade to **Trade Pending**. The next sync adds it to the service by itself, then
-  reads its status. To add straight away, use *More ▾* → **➕ Add to TrackingApp now** on Pending Trades.
+  reads its status. To add straight away, click **⟳ Sync tracking**.
 - A sync marks as added any number the service already has, so numbers you added in the service's app yourself
   don't need adding again.
 - A failed add (for example, a mistyped number) isn't retried by itself, so it doesn't use up an add on every sync;
-  it shows under *Needs attention*. Fix the number (the next sync adds it) or retry from *More ▾*.
+  it shows under *Needs attention*. Fix the number (the next sync adds it), or click **⟳ Sync tracking** to retry.
 - Labels bought in the app are tracked through the label service instead, in the same sync, and never use your
   tracking service's adds.
 - The carrier comes from the shipping method: UPS, FedEx, otherwise USPS.

@@ -109,7 +109,7 @@ You never type how many of something you have. The app works it out from your tr
 
 *The Dashboard (practice data): value cards across the top, holdings by metal, and the trades that need you under Needs attention.*
 
-- **Action row:** ⟳ Live prices, ⟳ Sync tracking, ➕ Add to TrackingApp and Reports, with spot price and tracking
+- **Action row:** ⟳ Live prices, ⟳ Sync tracking and Reports, with spot price and tracking
   status on the right.
 - **Cards:** units, cost basis, melt value, melt − cost, total sold, realized P/L, expenses, net P/L this year and this
   month, buys pending (value on the way), sells pending (value and estimated profit) and listed for sale (value and
@@ -396,8 +396,7 @@ can follow packages in that service's own app on your phone too. Pick the servic
 - Each service limits how many numbers you can add a day and how often you can sync. The app counts its own calls
   and won't make one that would go over, so an add is never wasted. Settings shows how many you've used.
 - Saving a tracking number sets the trade to **Trade Pending**. The next sync adds it to the service by itself,
-  then reads its status. To add straight away, use *More ▾* → **➕ Add to TrackingApp now** on Pending Trades (or the
-  Dashboard button), which adds the selected trades (or all waiting ones) after you confirm.
+  then reads its status. To add straight away, click **⟳ Sync tracking**.
 - A sync marks as added any number the service already has, so numbers you added in the service's app yourself
   don't need adding again.
 - **Clearing out finished packages:** after **⟳ Sync tracking**, the app lists the packages the service still
@@ -405,8 +404,8 @@ can follow packages in that service's own app on your phone too. Pick the servic
   to the clipboard so you can find and remove them in the service's app. A package shared with a trade that's
   still open isn't listed. Automatic syncs only mention the count in the status bar.
 - A failed add (for example, a mistyped number) isn't retried by itself, so it doesn't use up an add on every
-  sync; it shows under *Needs attention*. Fix the number (the next sync adds it) or retry with *More ▾* →
-  **➕ Add to TrackingApp now**.
+  timed sync; it shows under *Needs attention*. Fix the number (the next sync adds it), or click **⟳ Sync tracking**
+  to try it again.
 - On Pending Trades, *More ▾* also has **Track (carrier's page)**, which opens the carrier's tracking page for the
   selected trade.
 - The carrier comes from the shipping method: UPS, FedEx, otherwise USPS.

@@ -170,6 +170,8 @@ metal, name, mint, weight and grade count as one **product**.
 
 - **Type:** Vintage, Modern, Art, Generic or Sovereign, or type your own. Set it in **Edit**. Inventory can filter
   by type (*Not set* finds items without one). It doesn't affect prices or P/L.
+- **Weight filter:** Inventory's *Weight* list shows the weights your items have, lightest first (1 g, 1/10 oz,
+  1 oz, 10 oz, 1 kg…). Pick one to see only those items; with a metal chosen it lists only that metal's weights.
 - **Picture:** paste a web link to the item's photo into *Picture URL* in **Edit**. **Picture** on Inventory opens it.
   Serials of a product share one picture, and a serial can have its own instead.
 - **Cost:** an item bought in the app gets its cost from its buys. To change it, change the buy. An item imported from

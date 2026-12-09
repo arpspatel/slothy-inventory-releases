@@ -38,7 +38,8 @@ The app keeps itself up to date. It checks for a new version at most once a day 
 installs the new version and reopens the app. Every update is signed, and the app installs only updates signed by
 the publisher.
 
-Version numbers are the build date and time: `YY.MM.DD.HHMM`.
+Version numbers are `YY.MM.NN`: the year, the month and that month's release number (e.g. 26.12.09). Releases before
+26.12.09 used the build date and time.
 
 ## Your data
 

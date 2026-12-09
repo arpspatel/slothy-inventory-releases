@@ -1,6 +1,8 @@
 <img src="icon.png" width="96" alt="" align="left">
 
-# Slothy Inventory Manager
+# InventoryApp
+
+*Called Slothy Inventory Manager until version 26.12.10.*
 
 Windows desktop app for tracking a precious-metals inventory: buys and sells, trades in progress, shipping and P/L.
 
@@ -53,5 +55,5 @@ only for features you turn on:
 
 Items, prices, notes and usernames never leave your PC.
 
-- **Uninstalling:** Windows Settings → Apps → *Slothy Inventory Manager*. Your database in Documents is left alone.
+- **Uninstalling:** Windows Settings → Apps → *InventoryApp*. Your database in Documents is left alone.
 - If the app is open, setup and uninstall ask you to close it first.

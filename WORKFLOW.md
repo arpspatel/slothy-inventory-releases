@@ -1,6 +1,6 @@
-# Slothy Inventory Manager: setup and daily workflow
+# InventoryApp: setup and daily workflow
 
-Slothy Inventory Manager is a Windows desktop app. It tracks your bullion inventory, every buy and sell, shipping, and
+InventoryApp is a Windows desktop app. It tracks your bullion inventory, every buy and sell, shipping, and
 profit. The one rule to remember: **quantities are never typed in.** They come from trades, and only a trade marked
 **Trade Completed** (or Lost/No Refund) changes inventory or P/L.
 
@@ -469,7 +469,7 @@ order.
 | "Extra backup folder" warning when the app opens | The NAS or drive was offline or unplugged | Nothing to do: your normal backup was made, and the copy catches up next time. Or **Clear** the folder in Settings |
 | Keys missing on another PC | Keys are encrypted per Windows account | Enter them again in Settings |
 | "Something went wrong" message | An unexpected error; the last action may not have saved | Check what you just did. Details are in `error-log.txt` in `Documents\InventoryApp` |
-| Update check fails with a connection error | A firewall is blocking the app | Allow Slothy Inventory Manager in your firewall or antivirus, then **Help → Check for updates…** |
+| Update check fails with a connection error | A firewall is blocking the app | Allow InventoryApp in your firewall or antivirus, then **Help → Check for updates…** |
 
 ### Restoring a backup
 

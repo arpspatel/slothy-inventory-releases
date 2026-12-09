@@ -1,4 +1,4 @@
-# Slothy Inventory Manager: user guide
+# InventoryApp: user guide
 
 How to use the app, page by page. For a start-to-finish walkthrough of recording buys and sells, see
 [how the workflow works](WORKFLOW.md). To install the app, see the [README](README.md).

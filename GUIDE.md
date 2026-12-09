@@ -336,7 +336,9 @@ and one missing its street (practice data, fictional addresses).*
   paste it into a chat or email (several labels come out side by side). In the several-labels window: select bought
   rows → **📋 Copy label (picture)**. The label shows your return address, so only send it where that's fine.
 - **Refund a label to redo it:** select the trades on Pending Trades → *More ▾* → **↩ Refund label…**. It lists
-  each label and the total before asking. The trades lose the tracking number and go back to waiting to ship, and
+  each label and the total before asking. If a trade has more than one label (say you bought a second one for a
+  different box), you tick which to refund instead: the replaced one is ticked and the trade's own tracking number
+  isn't, so refunding just the replaced one leaves the trade as it is. Otherwise the trades lose the tracking number and go back to waiting to ship, and
   the app offers to make new labels for them right away. In the several-labels window, select bought rows and click
   **↩ Refund label**: they go back in the list, priced again, ready to buy. Only refund labels you haven't shipped
   with. A refund the label service refuses (e.g. a label already scanned) leaves that label on its trade and says

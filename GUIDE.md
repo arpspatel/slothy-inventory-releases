@@ -564,10 +564,22 @@ Google AI Pro subscription doesn't include an API key.) Settings shows this mont
   and works out which column is which. You review and adjust the result, try it with **Preview**, then **Import**. The
   rest of your data is never sent to Google. On the free tier, Google may use what it's sent to improve its products,
   including any names or addresses in those 25 rows.
-- **✨ AI price check** (Inventory): select up to 10 items, and Gemini searches the web for dealer prices and recent
-  sales, with links. **Price details** (one item) shows the suggested price and the sources, with
-  a *Use as ask* button. These are estimates, so check the links. Web search needs a paid-tier key (turn on billing in
-  AI Studio); the first 5,000 searches a month are free.
+- **✨ AI price check** (Inventory): select items and a window shows how each one will be priced before anything
+  runs, with the number of web searches, their rough cost and this month's searches so far:
+  - **Saved result:** checked within the last 14 days and the item hasn't been edited since. Nothing is called.
+  - **Your sales:** Modern, Generic or untyped items you've sold in the last 90 days. The suggested ask is today's
+    melt plus the premium over melt you got on those sales. Nothing is called. (The app keeps each day's spot from
+    version 26.12 on, so this uses sales made since then.)
+  - **Web search:** Vintage, Art and Sovereign items, anything you haven't sold recently, and *Re-price*. Gemini
+    searches the web for dealer prices and recent sales, with links. Up to 10 at a time.
+
+  **Price details** (one item) shows the suggested price, where it came from and the sources, with a *Use as ask*
+  button and **⟳ Re-price (web search)**. Web-search figures are estimates, so check the links. Web search needs a
+  paid-tier key (turn on billing in AI Studio); the first 5,000 searches a month are free.
+- **Limits:** Settings → Integrations → Gemini (AI) has a monthly limit of web searches and of calls (300 each to
+  start; 0 = no limit). Once one is used up the app refuses until next month, so a mistake can't run up a bill. It
+  also sets how many days a price check is reused, and two models: the *research model* that searches and a cheaper
+  *fast model* for the rest.
 
 ## Separate books (a partner's money, a personal collection)
 
@@ -610,7 +622,7 @@ its own tab, so you only see one area at a time:
 |---|---|---|
 | Integrations → Tracking… | Tracking | Tracking service, its key and usage, *Sync tracking*, *Delivery names* |
 | Integrations → Shipping labels… | Shipping labels | Label service token, *Ship-from address…* |
-| Integrations → Gemini (AI)… | Gemini (AI) | Gemini key, price-check sites, model, this month's usage |
+| Integrations → Gemini (AI)… | Gemini (AI) | Gemini key, price-check sites, research and fast models, reuse days, monthly limits, this month's usage |
 | Spot prices… | Spot prices | Manual prices, ⟳ Live prices, *Refresh live prices every … minutes* |
 | Consignments… | Consignments | *Use consignments in this book* (off unless you turn it on) |
 | Data & backups… | Data & backups | Database file, folders, *Move database…*, *Back up now…*, extra backup folder |

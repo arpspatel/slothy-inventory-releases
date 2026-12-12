@@ -64,7 +64,7 @@ labels, Gemini), *Spot prices* and *Data & backups*. Each opens the settings win
    **Every hour** or **Every 2 hours** so tracking updates on its own while the app is open.
 4. **Add the Gemini key (optional, Settings → Integrations → Gemini (AI)).** Only needed for AI spreadsheet import and ✨ AI price check. Create it free at
    [aistudio.google.com/apikey](https://aistudio.google.com/apikey). Web-search price checks need a paid-tier key. Set
-   your preferred price-check sites underneath.
+   your preferred price-check sites underneath, and the monthly limits on searches and calls.
 5. **Check spot prices.** Live prices load when the app opens. If they can't be fetched, type them in Settings →
    *Spot prices…* → **Save prices**. Copper is $/lb, Goldback is $ per Goldback; the others are $/troy oz. Optional: *Refresh live prices
    every … minutes* (5 or more) keeps them current while the app is open.
@@ -297,8 +297,10 @@ Everything on hand that you aren't keeping is for sale; there's nothing to list.
 3. **Price against spot:** *Avg cost/oz* shows what each ounce cost you, in the same ounce as spot, next to profit at
    ask, margin and premium over melt.
 4. An open sell takes its units off *Available* straight away. An item with nothing left to sell drops off the page.
-5. Optional: **✨ AI price check** (up to 10 items) researches dealer asks and recent sold prices; **Price details**
-   shows sources and a *Use as ask* button. Check the links before trusting it.
+5. Optional: **✨ AI price check** reuses a recent result, prices Modern and Generic items from your own recent sales,
+   and searches the web for the rest (Vintage, Art, Sovereign, nothing sold lately). A window shows which before it
+   runs. **Price details** shows sources, a *Use as ask* button and **⟳ Re-price**. Check web-search links before
+   trusting them.
 
 ### Shipping and tracking
 

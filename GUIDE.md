@@ -31,7 +31,7 @@ Integrations**, where it's stored encrypted on your PC.
 
 | Step | Service | What it adds | Cost |
 |---|---|---|---|
-| 1 | Google Gemini (AI) | Import a spreadsheet in any layout; AI price checks | Free |
+| 1 | Google Gemini (AI) | Import a spreadsheet in any layout; identify items from photos | Free |
 | 2 | Shippo | Buy shipping labels inside the app | Free account; you pay the postage |
 | 3 | Parcel (ParcelApp) | Track packages coming to you, and labels bought elsewhere | Premium, $4.99 a year |
 
@@ -45,10 +45,11 @@ spreadsheet as it is and works out which column is which. You don't have to conv
 2. Accept the terms if asked, then click **Create API key**. Copy the key.
 3. In the app, open **Settings → Integrations → Gemini (AI)…**, paste the key and click **Save key**.
 
-**Cost:** free. The free tier has daily limits that are far more than an import or a few price checks need. Settings
+**Cost:** free. The free tier has daily limits that are far more than an import needs. Settings
 shows this month's usage. A Gemini app or Google AI Pro subscription doesn't include an API key; you need this one.
 On the free tier, Google may use what it's sent to improve its products. For an import that's only the first 25 rows
-of each sheet. The AI price check's web search needs billing turned on in AI Studio; see [AI features](#ai-features).
+of each sheet. Identifying items from photos searches the web, which needs billing turned on in AI Studio; see
+[AI features](#ai-features).
 
 ### Step 2: a free Shippo account for shipping labels
 
@@ -174,6 +175,8 @@ metal, name, mint, weight and grade count as one **product**.
   1 oz, 10 oz, 1 kg…). Pick one to see only those items; with a metal chosen it lists only that metal's weights.
 - **Picture:** paste a web link to the item's photo into *Picture URL* in **Edit**. **Picture** on Inventory opens it.
   Serials of a product share one picture, and a serial can have its own instead.
+- **Photos:** **📷 Photos & identify** keeps a front, a back and other photos of an item on this PC, and can identify
+  it from them; see [AI features](#ai-features).
 - **Cost:** an item bought in the app gets its cost from its buys. To change it, change the buy. An item imported from
   your spreadsheet without a cost can be given one in **Edit** (*Cost / unit*).
 - **Deleting:** Delete removes an item, but only if it isn't on any trade other than its import. Otherwise the message
@@ -185,7 +188,7 @@ metal, name, mint, weight and grade count as one **product**.
 ### Combining items that are the same thing
 
 When the same thing ended up as several items (for example generic rounds bought at different times), select them on
-Inventory and click **Combine…**, then pick the one to keep. Their trades, returns, price checks and asking prices move
+Inventory and click **Combine…**, then pick the one to keep. Their trades, returns, photos and asking prices move
 to it, the others are deleted, and their cost pools into one average. The window shows realized P/L before and after,
 and a backup is made first. *Show → All items* finds sold-out ones too. Serialised pieces, or items of different metals
 or weights, can't be combined.
@@ -465,7 +468,6 @@ pending − keeping. Example: 2 bars on hand, 1 kept and 1 on an open sell leave
 - **Sell selected…** with several items selected starts one sell, with their available quantities and asking prices
   filled in. Double-click a Qty or Unit $ cell to change it. **Lot price…** splits one agreed total across the lines in
   proportion to their value. Anything you don't sell stays available.
-- **✨ AI price check** and **Price details** look up current prices; see [AI features](#ai-features).
 
 ## Consignments
 
@@ -564,22 +566,28 @@ Google AI Pro subscription doesn't include an API key.) Settings shows this mont
   and works out which column is which. You review and adjust the result, try it with **Preview**, then **Import**. The
   rest of your data is never sent to Google. On the free tier, Google may use what it's sent to improve its products,
   including any names or addresses in those 25 rows.
-- **✨ AI price check** (Inventory): select items and a window shows how each one will be priced before anything
-  runs, with the number of web searches, their rough cost and this month's searches so far:
-  - **Saved result:** checked within the last 14 days and the item hasn't been edited since. Nothing is called.
-  - **Your sales:** Modern, Generic or untyped items you've sold in the last 90 days. The suggested ask is today's
-    melt plus the premium over melt you got on those sales. Nothing is called. (The app keeps each day's spot from
-    version 26.12 on, so this uses sales made since then.)
-  - **Web search:** Vintage, Art and Sovereign items, anything you haven't sold recently, and *Re-price*. Gemini
-    searches the web for dealer prices and recent sales, with links. Up to 10 at a time.
-
-  **Price details** (one item) shows the suggested price, where it came from and the sources, with a *Use as ask*
-  button and **⟳ Re-price (web search)**. Web-search figures are estimates, so check the links. Web search needs a
-  paid-tier key (turn on billing in AI Studio); the first 5,000 searches a month are free.
+- **📷 Photos & identify** (Inventory, one item) or **New from photos…** (next to it):
+  - **Photos:** add a **front** and a **back** with *Choose…* or *Paste* (a photo copied from your phone or a
+    picture file copied in Explorer), plus any **other** photos. They're kept on this PC in the *photos* folder next
+    to your database, turned upright and resized, with the phone's location and camera details removed. Your
+    original file isn't changed. Double-click a photo to open it. The daily backup copies new photos to your extra
+    backup folder.
+  - **✨ Identify** sends the photos to Gemini. It reads the markings (maker, weight, fineness, serial, year) and
+    searches the web for what the item is: its variety, its reference-guide entry (for example allengelhard.com
+    for Engelhard bars), its **mintage** and how scarce it is, with links. Anything it can't read or find says
+    **Not available**; it doesn't guess.
+  - **Review:** each field shows your value next to the identified one. Click a row to tick or untick it. Empty
+    fields start ticked; anything that would replace a value you entered starts unticked; `=` means they already
+    match. **Apply ticked fields** saves them (tick *Apply to all serials* to update the whole product). From
+    *New from photos*, **Create item…** opens the new-item window filled in with the ticked fields, and the photos
+    join the item when you save it.
+  - The result is saved, so opening the window again costs nothing. *Identify again* asks Gemini again.
+  - Identifying searches the web, which needs a paid-tier key (turn on billing in AI Studio); the first 5,000
+    searches a month are free.
 - **Limits:** Settings → Integrations → Gemini (AI) has a monthly limit of web searches and of calls (300 each to
   start; 0 = no limit). Once one is used up the app refuses until next month, so a mistake can't run up a bill. It
-  also sets how many days a price check is reused, and two models: the *research model* that searches and a cheaper
-  *fast model* for the rest.
+  also has the *Reference sites* Identify prefers, and two models: the *research model* that reads the photos and
+  searches, and a cheaper *fast model* for the rest.
 
 ## Separate books (a partner's money, a personal collection)
 
@@ -622,7 +630,7 @@ its own tab, so you only see one area at a time:
 |---|---|---|
 | Integrations → Tracking… | Tracking | Tracking service, its key and usage, *Sync tracking*, *Delivery names* |
 | Integrations → Shipping labels… | Shipping labels | Label service token, *Ship-from address…* |
-| Integrations → Gemini (AI)… | Gemini (AI) | Gemini key, price-check sites, research and fast models, reuse days, monthly limits, this month's usage |
+| Integrations → Gemini (AI)… | Gemini (AI) | Gemini key, reference sites, research and fast models, monthly limits, this month's usage |
 | Spot prices… | Spot prices | Manual prices, ⟳ Live prices, *Refresh live prices every … minutes* |
 | Consignments… | Consignments | *Use consignments in this book* (off unless you turn it on) |
 | Data & backups… | Data & backups | Database file, folders, *Move database…*, *Back up now…*, extra backup folder |

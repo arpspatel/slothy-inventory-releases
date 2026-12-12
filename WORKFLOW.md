@@ -62,9 +62,9 @@ labels, Gemini), *Spot prices* and *Data & backups*. Each opens the settings win
    **Open folder**, **Move database…**, **Open / new database…** and **Back up now…**.
 3. **Set up tracking.** Settings → Integrations → *Tracking* → pick the *Service*, then paste its API key in **New key** → **Save key**. Optional: set *Sync tracking* to
    **Every hour** or **Every 2 hours** so tracking updates on its own while the app is open.
-4. **Add the Gemini key (optional, Settings → Integrations → Gemini (AI)).** Only needed for AI spreadsheet import and ✨ AI price check. Create it free at
-   [aistudio.google.com/apikey](https://aistudio.google.com/apikey). Web-search price checks need a paid-tier key. Set
-   your preferred price-check sites underneath, and the monthly limits on searches and calls.
+4. **Add the Gemini key (optional, Settings → Integrations → Gemini (AI)).** Only needed for AI spreadsheet import and identifying items from photos. Create it free at
+   [aistudio.google.com/apikey](https://aistudio.google.com/apikey). Identifying from photos searches the web, which needs a
+   paid-tier key. Set the reference sites it prefers underneath, and the monthly limits on searches and calls.
 5. **Check spot prices.** Live prices load when the app opens. If they can't be fetched, type them in Settings →
    *Spot prices…* → **Save prices**. Copper is $/lb, Goldback is $ per Goldback; the others are $/troy oz. Optional: *Refresh live prices
    every … minutes* (5 or more) keeps them current while the app is open.
@@ -96,7 +96,7 @@ day; the rest are for looking things up and reporting.
 | Page | Use it for | Key actions |
 |---|---|---|
 | **Dashboard** | Holdings at a glance: units, cost basis, melt, melt − cost, total sold, realized P/L, expenses, net P/L this year and this month, buys pending, sells pending (with estimated profit), available for sale (value and profit at ask). Holdings by metal (items, incoming, weight, cost, average cost per ounce, melt; Goldbacks at the Goldback rate), with ▸ to open each metal's types; metals aren't added together. *Needs attention* list. Tracking and spot status. The sidebar shows spot and the Goldback rate. | ⟳ Live prices, ⟳ Sync tracking, Reports |
-| **Inventory** | Every item with on hand, incoming, sell pending, bought, sold, avg cost, avg cost per ounce, on-hand cost, sold $, realized P/L, ounces, melt and available. Show → Available for sale lists only what you can still sell. Products with several serials fold under a bold row (▸). Yellow = has open trades; red = oversold. Type (Vintage, Modern, Art, Generic, Sovereign or your own) has its own column and filter. Filter by weight too (1 oz, 10 oz, 1 kg…). | ＋ New item, Buy more…, Sell selected…, Ask price…, Move to book…, ✨ AI price check, Price details, Keep…, Edit, Combine…, History, Picture, Delete |
+| **Inventory** | Every item with on hand, incoming, sell pending, bought, sold, avg cost, avg cost per ounce, on-hand cost, sold $, realized P/L, ounces, melt and available. Show → Available for sale lists only what you can still sell. Products with several serials fold under a bold row (▸). Yellow = has open trades; red = oversold. Type (Vintage, Modern, Art, Generic, Sovereign or your own) has its own column and filter. Filter by weight too (1 oz, 10 oz, 1 kg…). | ＋ New item, Buy more…, Sell selected…, Ask price…, Move to book…, 📷 Photos & identify, New from photos…, Keep…, Edit, Combine…, History, Picture, Delete |
 | **Pending Trades** | Open buys and sells, from payment to delivery. Pink = no items linked; green = delivered. | ＋ New buy / sell, Edit, $ Payment Completed, ✔ Trade Completed, 🏷 Create label…, 🖨 Print labels, 🖨 Packing slips, More (Track, Copy tracking link, Copy label as a picture, Refund label, Sync tracking now, Open post / order link, Set post / order link… for the selected trades, Partly delivered, Lost, Cancel, Delete) |
 | **Shipments Map** | Open packages by state: a bubble in each state with how many are there now (last scan, kept through scans with no place), green for delivered; one line per pair of states, pale for travelled and a bold arrow for still to go. States shaded by how many packages are headed there. | Sells / Buys and status filters, hover a dot, double-click to open the trade, ⟳ Sync tracking now (Ctrl+M) |
 | **Trade History** | Finished trades (completed, lost, cancelled) and the profit on every sale. *By trade*: one row per trade with total, cost, P/L, shipping gain or cost, payment and tracking. *By item sold*: one row per item with qty, sale price, cost basis, P/L, margin, buyer, payment. Footer: P/L − expenses = net. | By trade / By item sold, View / edit, Reopen, Return / refund…, Open link, Delete, From / To, This year |
@@ -104,7 +104,7 @@ day; the rest are for looking things up and reporting.
 | **Consignments** (turn on in Settings → Consignments…) | Items people gave you to sell for a fee: per person, items here and sold, your fees, paid out and still owed. Never part of your own stock or cost. | ＋ Take in items…, Pay out…, Give back unsold…, Statement…, Their fee %… |
 | **Counterparties** | Everyone you trade with, grouped by type with totals (counterparties, trades, open, bought from, sold to, last trade). ▸ opens a type. | ＋ New counterparty, Edit, Show trades, ＋ Buy from, ＋ Sell to, Delete |
 | **Expenses** | Shipping, materials, fees, other. Shipping and fees from trades, and label costs (uploaded files and labels bought in the app), show here automatically. Totals by category. | Add, edit, delete; date filter; Shipping labels… (upload, print, open, void) |
-| **Settings** (menu at the top, Ctrl+,) | Integrations (tracking service and sync timer; shipping labels: token, ship-from address; Gemini key, price-check sites), spot prices, data location and backups (with an optional extra backup folder), API usage. | Save key, Save prices, Move database…, Back up now…, Open backups, Choose folder… |
+| **Settings** (menu at the top, Ctrl+,) | Integrations (tracking service and sync timer; shipping labels: token, ship-from address; Gemini key, reference sites), spot prices, data location and backups (with an optional extra backup folder), API usage. | Save key, Save prices, Move database…, Back up now…, Open backups, Choose folder… |
 
 **By trade vs By item sold.** By trade includes buys, cancelled trades and shipping details. By item sold has only
 sales and lost trades, so you can sort every sale by item or margin across trades. Both use the same numbers, so the
@@ -297,10 +297,17 @@ Everything on hand that you aren't keeping is for sale; there's nothing to list.
 3. **Price against spot:** *Avg cost/oz* shows what each ounce cost you, in the same ounce as spot, next to profit at
    ask, margin and premium over melt.
 4. An open sell takes its units off *Available* straight away. An item with nothing left to sell drops off the page.
-5. Optional: **✨ AI price check** reuses a recent result, prices Modern and Generic items from your own recent sales,
-   and searches the web for the rest (Vintage, Art, Sovereign, nothing sold lately). A window shows which before it
-   runs. **Price details** shows sources, a *Use as ask* button and **⟳ Re-price**. Check web-search links before
-   trusting them.
+
+### Photos and identifying an item
+
+1. Inventory → select the item → **📷 Photos & identify** (or **New from photos…** for something not in the book
+   yet).
+2. Add a **front** and a **back** photo: *Choose…* a file, or copy a photo and click *Paste*. Add any *other*
+   photos (edge, box, certificate).
+3. Optional: **✨ Identify**. Gemini reads the markings and searches the web for the variety, reference-guide entry,
+   mintage and rarity. What it can't find says **Not available**.
+4. Tick the fields to use (click a row) → **Apply ticked fields**, or **Create item…** for a new one. Nothing
+   changes until you do.
 
 ### Shipping and tracking
 

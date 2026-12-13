@@ -31,7 +31,7 @@ Integrations**, where it's stored encrypted on your PC.
 
 | Step | Service | What it adds | Cost |
 |---|---|---|---|
-| 1 | Google Gemini (AI) | Import a spreadsheet in any layout; identify items from photos | Free |
+| 1 | Google Gemini (AI) | Import a spreadsheet in any layout; identify items from photos or their name | Free |
 | 2 | Shippo | Buy shipping labels inside the app | Free account; you pay the postage |
 | 3 | Parcel (ParcelApp) | Track packages coming to you, and labels bought elsewhere | Premium, $4.99 a year |
 
@@ -48,7 +48,7 @@ spreadsheet as it is and works out which column is which. You don't have to conv
 **Cost:** free. The free tier has daily limits that are far more than an import needs. Settings
 shows this month's usage. A Gemini app or Google AI Pro subscription doesn't include an API key; you need this one.
 On the free tier, Google may use what it's sent to improve its products. For an import that's only the first 25 rows
-of each sheet. Identifying items from photos searches the web, which needs billing turned on in AI Studio; see
+of each sheet. Identifying items (from photos or with Get info) searches the web, which needs billing turned on in AI Studio; see
 [AI features](#ai-features).
 
 ### Step 2: a free Shippo account for shipping labels
@@ -177,6 +177,8 @@ metal, name, mint, weight and grade count as one **product**.
   Serials of a product share one picture, and a serial can have its own instead.
 - **Photos:** **📷 Photos & identify** keeps a front, a back and other photos of an item on this PC, and can identify
   it from them; see [AI features](#ai-features).
+- **Get info:** in the new-item window or **Edit**, type the name and click **✨ Get info** to look up the mint,
+  variety, mintage and reference entry from the name alone; see [AI features](#ai-features).
 - **Cost:** an item bought in the app gets its cost from its buys. To change it, change the buy. An item imported from
   your spreadsheet without a cost can be given one in **Edit** (*Cost / unit*).
 - **Deleting:** Delete removes an item, but only if it isn't on any trade other than its import. Otherwise the message
@@ -558,7 +560,7 @@ from your spreadsheet have no date, so they show as **Undated** under All years.
 
 ## AI features
 
-Both use Google's Gemini and run only when you click their buttons. Create a free API key at
+All of them use Google's Gemini and run only when you click their buttons. Create a free API key at
 [aistudio.google.com/apikey](https://aistudio.google.com/apikey) and paste it into **Settings → Integrations → Gemini (AI)**. (A Gemini app or
 Google AI Pro subscription doesn't include an API key.) Settings shows this month's usage.
 
@@ -584,6 +586,15 @@ Google AI Pro subscription doesn't include an API key.) Settings shows this mont
   - The result is saved, so opening the window again costs nothing. *Identify again* asks Gemini again.
   - Identifying searches the web, which needs a paid-tier key (turn on billing in AI Studio); the first 5,000
     searches a month are free.
+- **✨ Get info** (in the new-item window, or **Edit** on an item): no photos needed. Type the name (the fuller the
+  better: year, maker, weight, for example *1985 Engelhard 10 oz bar*) and click **✨ Get info**. Gemini searches
+  the web for what you typed, plus any other fields you've filled in, and finds the mint, type, variety,
+  mintage and reference-guide entry, with links.
+  - The same review table shows what's on the form next to what was found. Tick the ones you want and click
+    **Fill in ticked fields**: they go onto the form, and nothing is saved until you click **Save**.
+  - When the name fits several varieties, Gemini lists them under *Markings* and leaves variety and mintage as
+    **Not available** rather than guess. Add detail to the name (or use photos) and ask again.
+  - The answer is saved: Get info with the same details shows it again for free. *Ask again* makes a new search.
 - **Limits:** Settings → Integrations → Gemini (AI) has a monthly limit of web searches and of calls (300 each to
   start; 0 = no limit). Once one is used up the app refuses until next month, so a mistake can't run up a bill. It
   also has the *Reference sites* Identify prefers, and two models: the *research model* that reads the photos and

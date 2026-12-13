@@ -62,8 +62,8 @@ labels, Gemini), *Spot prices* and *Data & backups*. Each opens the settings win
    **Open folder**, **Move database…**, **Open / new database…** and **Back up now…**.
 3. **Set up tracking.** Settings → Integrations → *Tracking* → pick the *Service*, then paste its API key in **New key** → **Save key**. Optional: set *Sync tracking* to
    **Every hour** or **Every 2 hours** so tracking updates on its own while the app is open.
-4. **Add the Gemini key (optional, Settings → Integrations → Gemini (AI)).** Only needed for AI spreadsheet import and identifying items from photos. Create it free at
-   [aistudio.google.com/apikey](https://aistudio.google.com/apikey). Identifying from photos searches the web, which needs a
+4. **Add the Gemini key (optional, Settings → Integrations → Gemini (AI)).** Only needed for AI spreadsheet import and identifying items (from photos, or Get info from the name). Create it free at
+   [aistudio.google.com/apikey](https://aistudio.google.com/apikey). Identifying searches the web, which needs a
    paid-tier key. Set the reference sites it prefers underneath, and the monthly limits on searches and calls.
 5. **Check spot prices.** Live prices load when the app opens. If they can't be fetched, type them in Settings →
    *Spot prices…* → **Save prices**. Copper is $/lb, Goldback is $ per Goldback; the others are $/troy oz. Optional: *Refresh live prices
@@ -308,6 +308,10 @@ Everything on hand that you aren't keeping is for sale; there's nothing to list.
    mintage and rarity. What it can't find says **Not available**.
 4. Tick the fields to use (click a row) → **Apply ticked fields**, or **Create item…** for a new one. Nothing
    changes until you do.
+
+No photos? In the new-item window (or **Edit**), type the name, for example *1985 Engelhard 10 oz bar*, and click
+**✨ Get info**. Gemini looks it up from the name and any other fields you've filled in. Tick what to use →
+**Fill in ticked fields** → check the form → **Save**.
 
 ### Shipping and tracking
 

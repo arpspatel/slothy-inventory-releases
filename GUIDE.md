@@ -177,6 +177,11 @@ metal, name, mint, weight and grade count as one **product**.
   Serials of a product share one picture, and a serial can have its own instead.
 - **Photos:** **📷 Photos & identify** keeps a front, a back and other photos of an item on this PC, and can identify
   it from them; see [AI features](#ai-features).
+- **Preview:** the panel on the right of Inventory shows the selected item's photo (front first; click a thumbnail
+  under it for the back or other photos, double-click to open it full size) and its details: mint, variety,
+  mintage, cert, serial, ask price and reference, with clickable links. The **📷** column marks items that have
+  photos; click its heading to sort them together. **Hide ▸** gives the table the full width again; **◂** brings
+  the panel back.
 - **Get info:** in the new-item window or **Edit**, type the name and click **✨ Get info** to look up the mint,
   variety, mintage and reference entry from the name alone; see [AI features](#ai-features).
 - **Cost:** an item bought in the app gets its cost from its buys. To change it, change the buy. An item imported from
@@ -660,6 +665,8 @@ Closing the window keeps everything as saved; each part has its own **Save** but
 - **Automatic backups:** a copy of your database is saved in a `backups` folder next to it each day you open the app
   (last 30 kept), before anything is deleted (last 20) and before each update (last 10). *Open backups* shows them. To
   restore one, close the app and copy it over `inventory.db`, or use **File → Open / new database…**.
+  Item photos are copied to `backups\photos` at the same time (new ones only; they're never removed, so a photo
+  you replace is still there for an older backup).
 - **Extra backup folder:** Settings → *Data & backups* → *Extra backup folder* → **Choose folder…** (for example a
   NAS share or a USB drive). Every automatic backup is then also copied there in two formats: the database
   (`.db`, to restore from) and an Excel workbook with the same name (`.xlsx`, the same sheets as **File → Export to
@@ -667,8 +674,9 @@ Closing the window keeps everything as saved; each part has its own **Save** but
   (7 by default) removes older ones from that folder so it doesn't fill up. Leave the folder blank to keep backups
   only next to the database. If the folder can't be reached, your normal backup is still
   made, the app tells you, and today's copy goes there the next time the app opens. **Clear** turns it off.
+  The photos are copied there too, into a *photos* folder.
 - **Data location:** shows where your database is, with *Open folder*, *Move database…*, *Open / new database…* and
-  *Back up now…*. The app remembers the location. If that folder is missing (for example, an unplugged drive), it
+  *Back up now…* (which also copies the photos into a *photos* folder next to the backup). The app remembers the location. If that folder is missing (for example, an unplugged drive), it
   warns you and opens the default one.
 - **Errors:** an unexpected error shows a message and is saved to `error-log.txt` in `Documents\InventoryApp`.
 - **Moving to a new PC:** copy `inventory.db` across. API keys can't be read on another PC or Windows account, so enter

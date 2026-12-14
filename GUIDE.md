@@ -433,34 +433,27 @@ can follow packages in that service's own app on your phone too. Pick the servic
   not a word like Buy, Sell or Gold. Leave them blank for just the trade number. The number matches the trade in
   Pending Trades.
 
-### Shipments map
+### Where a package is
 
-**Shipments Map** (in the sidebar, or Ctrl+M) shows your open packages by **state**: where they started, which
-state they're in now and which state they're going to.
+Click a trade in **Pending Trades** and a map opens under the list showing where its package is:
 
-- **A bubble in each state** with the number of packages there now, from their last tracking scan. Orange = sells
-  on the way, purple = buys coming to you, blue = labels not scanned yet (still where they started), red-orange = a
-  problem (an exception, a failed attempt, or no updates). A **green** bubble counts the packages delivered in that
-  state.
-- **One line per pair of states**, however many packages share it, thicker for more (with the count on it). A
-  **thin pale line** is the part already travelled (start state → state it's in now); a **bold line with an
-  arrow** is the part still to go (now → where it's headed).
-- Small north-eastern states (MA, RI, CT, NJ, DE, MD, DC) have their bubble out in the Atlantic with a thin line to
-  the state, so they don't pile up on each other. Your own state says **· You**.
-- **States are shaded** by how many packages are headed there. The list on the right counts them: "Now in: NE 2 · TX
-  1" and "Going to: CO 2 · WA 1".
+- **From** where it started (your ship-from address for a sell, the trade's address for a buy) and **To** where
+  it's going, with the destination state shaded.
+- **Now** where its last tracking scan was. A **thin pale line** is the part already travelled; a **bold line with
+  an arrow** is the part still to go. Orange = a sell, purple = a buy coming to you, red-orange = a problem (an
+  exception, a failed attempt, or no updates), green = delivered.
+- Not scanned yet, or no tracking number yet: the line runs from where it starts to where it's going.
 - **Last known location:** when a scan has no place (for example *In transit to next facility*), the package stays
-  in the state it was last scanned in.
-- Hover a bubble or a line's count to see the trades, their last scan and where they're going; click it to pick them
-  in the list; double-click a bubble or a row to open the trade. Tick **Sells** / **Buys** and the statuses to show
-  only some.
-- A package with no scanned place yet and no address to start from is listed under the table instead.
+  where it was last scanned.
+- The details are on the right: status, from, now (with the time of the last scan), to and the latest event.
+  **Track (carrier's page)** opens the carrier's tracking page; double-click the map to open the trade.
+- **Hide ▾** folds the map away to one line under the list, and the app remembers; **Show ▴** brings it back.
 - It updates with every tracking sync. The map, cities and ZIP codes are built into the app (US Census data), so
   nothing is looked up online and no address leaves your PC.
 
-![Shipments map](images/shipments-map.png)
-*Packages counted by the state they're in now, a line per pair of states: pale for travelled, an arrow for still to go
-(practice data, made-up addresses).*
+![Pending Trades with a trade's map](images/pending-map.png)
+*A sell picked in Pending Trades: travelled so far in pale, still to go with an arrow (practice data, made-up
+addresses).*
 
 ## Selling: what's available
 
@@ -703,7 +696,6 @@ For any other layout, use **Import any spreadsheet with AI…** (see [AI feature
 | Keys | Does |
 |---|---|
 | Ctrl+1 … Ctrl+9 | Dashboard, Inventory, Pending Trades, Trade History, Reports, Consignments, (a shared book's page), Counterparties, Expenses |
-| Ctrl+M | Shipments Map |
 | Ctrl+, | Settings |
 | Ctrl+B | New buy |
 | Ctrl+S | New sell |

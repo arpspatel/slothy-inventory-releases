@@ -411,6 +411,10 @@ can follow packages in that service's own app on your phone too. Pick the servic
   and won't make one that would go over, so an add is never wasted. Settings shows how many you've used.
 - Saving a tracking number sets the trade to **Trade Pending**. The next sync adds it to the service by itself,
   then reads its status. To add straight away, click **⟳ Sync tracking**.
+- **An order in several boxes:** put every tracking number in the trade's *Tracking #*, with commas between them.
+  Each box is added and followed on its own, and the trade becomes **Delivered** only when every box has arrived.
+  Pending Trades shows how many have arrived (*1 of 2 boxes delivered*), the trade window lists each box, and
+  **Track (carrier's page)** opens a page for each. Adding a second number later doesn't add the first one again.
 - A sync marks as added any number the service already has, so numbers you added in the service's app yourself
   don't need adding again.
 - **Clearing out finished packages:** after **⟳ Sync tracking**, the app lists the packages the service still
@@ -443,6 +447,7 @@ Click a trade in **Pending Trades** and a map opens under the list showing where
   an arrow** is the part still to go. Orange = a sell, purple = a buy coming to you, red-orange = a problem (an
   exception, a failed attempt, or no updates), green = delivered.
 - Not scanned yet, or no tracking number yet: the line runs from where it starts to where it's going.
+- **Several boxes:** each box has its own marker and line (*Box 1*, *Box 2*), and the details list where each one is.
 - **Last known location:** when a scan has no place (for example *In transit to next facility*), the package stays
   where it was last scanned.
 - The details are on the right: status, from, now (with the time of the last scan), to and the latest event.

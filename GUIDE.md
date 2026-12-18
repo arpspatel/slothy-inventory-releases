@@ -258,8 +258,11 @@ Your open trades. Right-click a trade (or use **More ▾**) for the less common 
 **🖨 Packing slips** lists the open sells that haven't been delivered yet, with the ones you had selected already
 ticked. **Print selected** opens the same print window as labels, with a preview of each 4x6 page:
 
-- Each sell is a slip: **username · name · tracking**, then one line per item (qty, weight and name, grade, serial).
-- If you bought the label in the app, the slip also shows **Box:** the box and weight you bought it for
+- Each sell is a framed slip: the **username** and trade number on a black band, then the buyer's name, the shipping
+  method and the **tracking** number (in blocks of four, easy to check against the label; a line for each box when
+  there are several). Then one line per item, with a box to tick as you pack it, the quantity in bold and the weight
+  and name, grade and serial. The bottom corner counts the lines and pieces. No prices are printed.
+- If you bought the label in the app, the slip also shows **Box**: the box and weight you bought it for
   (e.g. *10x8x4 in · 1 lb 4 oz* or *Small Flat Rate Box · 6 oz*), so you know what to pack it in; labels bought
   before this version get theirs filled in at the next tracking sync. The list has a
   *Box* column too.
@@ -275,7 +278,7 @@ ticked. **Print selected** opens the same print window as labels, with a preview
 
 ![A 4x6 packing slip label](images/packing-slip-label.png)
 
-*Four sells on one 4x6 label: username, tracking (or *no tracking* yet), then one line per item, with a ✂ cut line between slips.*
+*Three sells on one 4x6 label: username and trade number, shipping method, tracking (or *not yet*), then the items to tick off, with a ✂ cut line between slips.*
 
 ### Buying shipping labels
 

@@ -602,15 +602,23 @@ Google AI Pro subscription doesn't include an API key.) Settings shows this mont
     **Fill in ticked fields**: they go onto the form, and nothing is saved until you click **Save**.
   - When the name fits several varieties, Gemini lists them under *Markings* and leaves variety and mintage as
     **Not available** rather than guess. Add detail to the name (or use photos) and ask again.
-  - **Stock picture:** beside the answer, the app shows the product pictures from the pages Gemini found (no extra
-    AI call: it just opens those pages). Click one to choose it (click again to unchoose; double-click opens the
-    page it came from), then **Fill in**: its link goes into *Picture URL*, and when you save, an item with no
-    photos of its own gets it as its front photo. The Inventory preview and Photos & identify mark it as a *stock
-    picture*; a front photo of your own replaces it. Some sites don't allow downloads, and the links in an older
+  - **Stock pictures:** beside the answer, the app shows the product pictures from the pages Gemini found (no extra
+    AI call: it just opens those pages). Click one for the **front** and another for the **back**; click a chosen
+    one to switch it or clear it, and *Open its page* shows where the last one clicked came from. **Fill in** puts
+    the front's link into *Picture URL*, and when you save they become the item's front and back photos, except
+    where it already has a photo of your own (yours are never replaced). The Inventory preview and Photos &
+    identify mark them as *stock pictures*; a photo of your own replaces one. Some sites don't allow downloads, and the links in an older
     answer stop working after a while: *Ask again* finds fresh pages, or copy a picture in your browser and
     **Paste** it in Photos & identify. Pictures belong to the sites they're from: for a listing, your own photos
     are safest.
   - The answer is saved: Get info with the same details shows it again for free. *Ask again* makes a new search.
+- **Stock pictures for several items:** select them on Inventory (Ctrl+click or Shift+click; a product row counts
+  once) and click **Stock pictures…**. **✨ Find pictures** goes through them one by one and shows each item's
+  pictures. An item with a saved Get info answer needs no AI call; one without gets a Get info search first (one
+  web search each, counted in your monthly limit). The first picture starts as the front of every item without a
+  front photo of its own; change the choices the same way as in Get info, then **Save chosen pictures**. Items that
+  already have their own front and back are skipped, a blank *Picture URL* gets the front's link, and **Stop**
+  finishes the item being looked up and stops there.
 - **Limits:** Settings → Integrations → Gemini (AI) has a monthly limit of web searches and of calls (300 each to
   start; 0 = no limit). Once one is used up the app refuses until next month, so a mistake can't run up a bill. It
   also has the *Reference sites* Identify prefers, and two models: the *research model* that reads the photos and

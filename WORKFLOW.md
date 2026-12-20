@@ -52,7 +52,7 @@ Setup takes about 15 minutes: install the app, add two keys, check spot prices, 
 Everything below is in the **Settings** menu at the top of the window (Ctrl+,): *Integrations* (Tracking, Shipping
 labels, Gemini), *Spot prices* and *Data & backups*. Each opens the settings window on that tab.
 
-1. **Install the app.** Download `SlothyInventorySetup-<version>.exe` from the
+1. **Install the app.** Download `InventoryAppSetup-<version>.exe` from the
    [latest release](https://github.com/arpspatel/slothy-inventory-releases/releases/latest) and run it. If Windows shows
    a SmartScreen warning, click **More info** → **Run anyway**; it appears because the installer isn't code-signed.
    Choose **Install for me only** (no admin rights needed) or **Install for all users**. Then open the app from the

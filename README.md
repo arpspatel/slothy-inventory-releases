@@ -21,7 +21,7 @@ spreadsheet layout), a free Shippo account (shipping labels) and a Parcel subscr
 
 ## Download
 
-Get **`SlothyInventorySetup-<version>.exe`** from the [latest release](../../releases/latest).
+Get **`InventoryAppSetup-<version>.exe`** from the [latest release](../../releases/latest).
 
 ## Install
 

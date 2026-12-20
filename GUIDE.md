@@ -173,8 +173,9 @@ metal, name, mint, weight and grade count as one **product**.
   by type (*Not set* finds items without one). It doesn't affect prices or P/L.
 - **Weight filter:** Inventory's *Weight* list shows the weights your items have, lightest first (1 g, 1/10 oz,
   1 oz, 10 oz, 1 kg…). Pick one to see only those items; with a metal chosen it lists only that metal's weights.
-- **Picture:** paste a web link to the item's photo into *Picture URL* in **Edit**. **Picture** on Inventory opens it.
-  Serials of a product share one picture, and a serial can have its own instead.
+- **Picture:** paste a web link to the item's photo into *Picture URL* in **Edit**, or pick a stock picture in
+  **✨ Get info**. **Picture** on Inventory opens it. Serials of a product share one picture, and a serial can have
+  its own instead.
 - **Photos:** **📷 Photos & identify** keeps a front, a back and other photos of an item on this PC, and can identify
   it from them; see [AI features](#ai-features).
 - **Preview:** the panel on the right of Inventory shows the selected item's photo (front first; click a thumbnail
@@ -183,7 +184,8 @@ metal, name, mint, weight and grade count as one **product**.
   photos; click its heading to sort them together. **Hide ▸** gives the table the full width again; **◂** brings
   the panel back.
 - **Get info:** in the new-item window or **Edit**, type the name and click **✨ Get info** to look up the mint,
-  variety, mintage and reference entry from the name alone; see [AI features](#ai-features).
+  variety, mintage and reference entry from the name alone, and to pick a stock picture of it; see
+  [AI features](#ai-features).
 - **Cost:** an item bought in the app gets its cost from its buys. To change it, change the buy. An item imported from
   your spreadsheet without a cost can be given one in **Edit** (*Cost / unit*).
 - **Deleting:** Delete removes an item, but only if it isn't on any trade other than its import. Otherwise the message
@@ -600,6 +602,14 @@ Google AI Pro subscription doesn't include an API key.) Settings shows this mont
     **Fill in ticked fields**: they go onto the form, and nothing is saved until you click **Save**.
   - When the name fits several varieties, Gemini lists them under *Markings* and leaves variety and mintage as
     **Not available** rather than guess. Add detail to the name (or use photos) and ask again.
+  - **Stock picture:** beside the answer, the app shows the product pictures from the pages Gemini found (no extra
+    AI call: it just opens those pages). Click one to choose it (click again to unchoose; double-click opens the
+    page it came from), then **Fill in**: its link goes into *Picture URL*, and when you save, an item with no
+    photos of its own gets it as its front photo. The Inventory preview and Photos & identify mark it as a *stock
+    picture*; a front photo of your own replaces it. Some sites don't allow downloads, and the links in an older
+    answer stop working after a while: *Ask again* finds fresh pages, or copy a picture in your browser and
+    **Paste** it in Photos & identify. Pictures belong to the sites they're from: for a listing, your own photos
+    are safest.
   - The answer is saved: Get info with the same details shows it again for free. *Ask again* makes a new search.
 - **Limits:** Settings → Integrations → Gemini (AI) has a monthly limit of web searches and of calls (300 each to
   start; 0 = no limit). Once one is used up the app refuses until next month, so a mistake can't run up a bill. It

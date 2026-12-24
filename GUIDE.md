@@ -119,7 +119,8 @@ You never type how many of something you have. The app works it out from your tr
 - **Holdings by metal and type:** one row per metal with items on hand, items incoming (on open buys), weight, cost,
   average cost per ounce and melt (Goldbacks: value at the Goldback rate).
   ▸ opens its types.
-- **Needs attention:** open trades that are waiting on a step from you.
+- **Needs attention:** open trades that are waiting on a step from you. An [Open Box](#buying-and-selling) trade
+  isn't listed just for waiting to ship; the trade cards count it as *open box*.
 
 ## Inventory
 
@@ -231,6 +232,11 @@ Start a trade from the **Trade** menu, the Quick actions or the buttons on each 
 - **Paid or not:** **Paid?** on the trade follows the status at first and then stays as you set it, so adding tracking
   to an unpaid trade doesn't make it look paid. An unpaid trade shows **· unpaid** and appears under *Needs attention*.
   **$ Payment Completed** (Pending Trades) or *Mark paid* (Trade History) clears it.
+- **Open Box (ship later):** when a buyer pays for items now and wants them shipped later together with more, set
+  **Ship method** to **Open Box**. Keep the one trade open and add their next items to it. Until it has a tracking
+  number, the Dashboard counts it as *open box* and doesn't remind you to ship it or how long it has been open. When
+  the box ships, pick the carrier as the ship method and add the tracking number (buying the label in the app sets
+  the carrier for you); from then on it's a normal trade.
 - **Counterparty box:** start typing to pick someone you've traded with. Their type and address are filled in. A new
   name is saved as a counterparty with the trade.
 
